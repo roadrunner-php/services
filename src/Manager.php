@@ -64,6 +64,8 @@ final class Manager
      * @param int<0, max> $stopTimeout Timeout for the process stop operation.
      * @throws Exception\ServiceException
      * @see https://docs.roadrunner.dev/plugins/service
+     *
+     * @psalm-suppress RedundantConditionGivenDocblockType The asserts guard callers that ignore the docblock ranges.
      */
     public function create(
         string $name,
