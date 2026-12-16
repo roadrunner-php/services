@@ -10,6 +10,7 @@
         "supervisor",
         "rpc"
     ],
+    "homepage": "https://roadrunner.dev/",
     "license": "MIT",
     "authors": [
         {
@@ -29,13 +30,12 @@
             "homepage": "https://github.com/roadrunner-server/roadrunner/graphs/contributors"
         }
     ],
-    "homepage": "https://roadrunner.dev/",
     "support": {
-        "docs": "https://docs.roadrunner.dev/docs/plugins/service",
         "issues": "https://github.com/roadrunner-server/roadrunner/issues",
         "source": "https://github.com/roadrunner-php/services",
+        "docs": "https://docs.roadrunner.dev/docs/plugins/service",
         "forum": "https://forum.roadrunner.dev/",
-        "chat": "https://discord.gg/V6EK4he"
+        "chat": "https://discord.gg/spiralphp"
     },
     "funding": [
         {
