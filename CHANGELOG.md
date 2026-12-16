@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.4.2](https://github.com/roadrunner-php/services/compare/2.4.1...2.4.2) (2026-12-16)
+
+
+### Dependencies
+
+* require google/protobuf 4.31.1 ([#36](https://github.com/roadrunner-php/services/issues/36)) ([fcdac44](https://github.com/roadrunner-php/services/commit/fcdac4425095fe189e6d588b88365a90a6cd9c4b))
+
+
+### Code Refactoring
+
+* move Psalm to vendor-bin and upgrade to Psalm 7 ([#28](https://github.com/roadrunner-php/services/issues/28)) ([3d084b1](https://github.com/roadrunner-php/services/commit/3d084b18028260bf57102ba49e39555e34df3973))
+
 ## [2.4.1](https://github.com/roadrunner-php/services/compare/2.4.0...2.4.1) (2026-10-19)
 
 
